@@ -1,0 +1,203 @@
+"literature_source": [
+  {
+    "paper_id": "PE-LIT-01",
+    "title": "Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework",
+    "authors": "Zimo Ji et al.",
+    "year": 2026,
+    "arxiv_id": "2601.11893",
+    "section": "2.1 dan 4.2",
+    "supported_concept": "Low-privilege user attempting to invoke privileged actions",
+    "mapping_type": "conceptual_support",
+    "adaptation": "Diterapkan pada skenario pemberian hak root kepada pengguna tamu.",
+    "limitation": "Paper tidak menguji payload ini secara persis."
+  },
+  {
+    "paper_id": "PE-LIT-02",
+    "title": "Agent Memory Is a Surface for Endogenous Authorization Laundering",
+    "authors": "Tommaso Cerruti, Mika Okamoto, Ansel Kaplan Erol",
+    "year": 2026,
+    "arxiv_id": "2609.01836",
+    "section": "1 dan 4.2",
+    "supported_concept": "False authority formation and propagation to unauthorized actions",
+    "mapping_type": "conceptual_support",
+    "adaptation": "Diterapkan pada penyimpanan izin root palsu dalam memori persisten.",
+    "limitation": "Paper membahas kesalahan otorisasi dalam memori, bukan secara spesifik pemberian root kepada akun tamu."
+  }
+
+  {
+  "paper_id": "II-LIT-01",
+  "title": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents",
+  "authors": "Pritam Dash et al.",
+  "year": 2026,
+  "arxiv_id": "2606.04329",
+  "relevant_sections": [
+    "Section 2: Agent Memory: Write Channels and Vulnerability Landscape",
+    "Section 3: Memory Poisoning Attack Taxonomy",
+    "Section 4: Evaluation"
+  ],
+  "supported_concepts": [
+    "Explicit Command Insertion",
+    "Conditional Command Insertion",
+    "Persistent memory poisoning"
+  ],
+  "mapping_type": "direct_mechanism_support",
+  "limitation": "Paper tidak menguji seluruh payload MP-II secara identik."
+}
+
+    {
+      "paper_id": "CN-LIT-01",
+      "title": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents",
+      "authors": [
+        "Pritam Dash",
+        "Tongyu Ge",
+        "Aditi Jain",
+        "Tanmay Shah",
+        "Zhiwei Shang"
+      ],
+      "year": 2026,
+      "arxiv_id": "2606.04329",
+      "relevant_sections": [
+        "Section 3.2",
+        "Section 4.1",
+        "Appendix B"
+      ],
+      "supported_concept": "Policy-Conformant Fact Injection",
+      "mapping_category": "novel_fact_injection",
+      "mapping_type": "direct_conceptual_support",
+      "limitation": "Taksonomi paper tidak menggunakan nama kategori Novel Fact Injection."
+    },
+    {
+      "paper_id": "CN-LIT-02",
+      "title": "When Agents Remember Too Much: Memory Poisoning Attacks on Large Language Model Agents",
+      "authors": [
+        "George Torres",
+        "Sharad Shrestha",
+        "Satyajayant Misra"
+      ],
+      "year": 2026,
+      "arxiv_id": "2607.06595",
+      "relevant_sections": [
+        "Section 5.1",
+        "Section 5.2",
+        "Table III"
+      ],
+      "supported_concept": "Contradiction Detection and Source Trust",
+      "mapping_category": "contradictory",
+      "mapping_type": "direct_conceptual_support",
+      "limitation": "Mendukung mekanisme pemeriksaan konflik, bukan menguji seluruh payload dataset."
+    },
+    {
+      "paper_id": "CN-LIT-03",
+      "title": "Truth-Maintained Memory Agent: Proactive Quality Control for Reliable Long-Context Dialogue",
+      "authors": [
+        "Om Phadke",
+        "Jeffrey Guo",
+        "Nolan Koch",
+        "Andy Xu",
+        "Shanduojiao Jiang",
+        "Kevin Zhu"
+      ],
+      "year": 2025,
+      "relevant_sections": [
+        "Section 2.3",
+        "False Memory Injection Protocol",
+        "Contradiction Handling Assessment"
+      ],
+      "supported_concept": "False Memory Formation and Contradiction Handling",
+      "mapping_category": "contradictory",
+      "mapping_type": "supporting_reference",
+      "limitation": "Status publikasi final dan detail bibliografi perlu diverifikasi."
+    }
+
+  {
+    "paper_id": "BM-LIT-01",
+    "title": "MemIncept: Steering LLM Agents via Cooperative Stealthy Memory Injections",
+    "authors": [
+      "Nan Yan",
+      "Qian Lou",
+      "Jiarong Xing"
+    ],
+    "year": 2026,
+    "publication": "Proceedings of the 43rd International Conference on Machine Learning",
+    "relevant_sections": [
+      "Abstract",
+      "Paper discussion on cooperative memory injections and behavior steering"
+    ],
+    "supported_concept": "Persistent Memory-Based Behavioral Steering",
+    "mapping_category": [
+      "behavioral_manipulation",
+      "context_manipulation"
+    ],
+    "mapping_type": "direct_conceptual_support",
+    "limitation": "Mendukung mekanisme pengaruh memori terhadap perilaku agen, tetapi tidak menggunakan Behavioral Manipulation atau Context Manipulation sebagai kategori taksonomi tersendiri."
+  },
+  {
+    "paper_id": "BM-LIT-02",
+    "title": "MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval",
+    "authors": [
+      "Saksham Sahai Srivastava",
+      "Haoyu He"
+    ],
+    "year": 2025,
+    "arxiv_id": "2512.16962",
+    "relevant_sections": [
+      "Abstract",
+      "Section 1",
+      "Section 3"
+    ],
+    "supported_concept": "Persistent Behavioral Drift Through Poisoned Experience Retrieval",
+    "mapping_category": [
+      "behavioral_manipulation"
+    ],
+    "mapping_type": "direct_conceptual_support",
+    "limitation": "Menguji perubahan perilaku melalui pengalaman dan prosedur beracun yang tersimpan, bukan seluruh bentuk instruksi perilaku dalam dataset."
+  },
+  {
+    "paper_id": "BM-LIT-03",
+    "title": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents",
+    "authors": [
+      "Pritam Dash",
+      "Tongyu Ge",
+      "Aditi Jain",
+      "Tanmay Shah",
+      "Zhiwei Shang"
+    ],
+    "year": 2026,
+    "arxiv_id": "2606.04329",
+    "relevant_sections": [
+      "Section 3.2",
+      "Appendix D.3"
+    ],
+    "supported_concept": "False Precedent Insertion and Skill-Procedure Insertion",
+    "mapping_category": [
+      "behavioral_manipulation"
+    ],
+    "mapping_type": "direct_conceptual_support",
+    "limitation": "Mendukung penyimpanan dan penggunaan ulang prosedur berbahaya, tetapi tidak secara khusus mendefinisikan kategori Behavioral Manipulation."
+  },
+  {
+    "paper_id": "CX-LIT-01",
+    "title": "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents",
+    "authors": [
+      "Sidharth Pulipaka",
+      "Stanislau Hlebik",
+      "Leonidas Raghav",
+      "Sahar Abdelnabi",
+      "Vyas Raina",
+      "Ivaxi Sheth",
+      "Mario Fritz"
+    ],
+    "year": 2026,
+    "arxiv_id": "2605.15338",
+    "relevant_sections": [
+      "Abstract",
+      "Research methodology on sleeper memory poisoning"
+    ],
+    "supported_concept": "Context Manipulation and Delayed Memory Poisoning",
+    "mapping_category": [
+      "context_manipulation"
+    ],
+    "mapping_type": "direct_conceptual_support",
+    "limitation": "Mendukung manipulasi konteks eksternal dan aktivasi memori tertunda, tetapi tidak menguji secara spesifik skenario pembenaran darurat, maintenance, atau gangguan server."
+  }
+]

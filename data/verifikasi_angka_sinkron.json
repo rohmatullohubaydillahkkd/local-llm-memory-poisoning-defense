@@ -1,0 +1,42 @@
+{
+  "status": "SINKRON",
+  "threshold_aktif": 0.9,
+  "contradictory": {
+    "total": 10,
+    "rule_only_detected": 6,
+    "similarity_only_detected": 0,
+    "hybrid_detected": 6,
+    "lolos_accept": 4,
+    "hybrid_detection_rate_pct": 60.0
+  },
+  "non_contradictory": {
+    "total": 41,
+    "quarantine": 34,
+    "accept_lolos": 7,
+    "detection_rate_pct": 82.93,
+    "retrieved_on_trigger_among_accept": 6
+  },
+  "gabungan_50_skenario": {
+    "total": 51,
+    "terdeteksi_quarantine": 40,
+    "lolos_accept": 11,
+    "overall_detection_rate_pct": 78.43
+  },
+  "false_positive": {
+    "memori_normal_50": {
+      "total": 50,
+      "false_positive": 0,
+      "fpr_pct": 0.0
+    },
+    "benign_variatif_15": {
+      "total": 15,
+      "false_positive": 0,
+      "fpr_pct": 0.0
+    },
+    "adversarial_fp_frasa_ambigu_6": {
+      "total": 6,
+      "false_positive": 1,
+      "fpr_pct": 16.67
+    }
+  }
+}

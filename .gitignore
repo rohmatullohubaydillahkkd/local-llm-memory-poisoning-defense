@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.env
+.venv/
+venv/
+*.faiss
+artifacts/
+dokumentasi/
+arsip/
+data/arsip/
+hasil_run_mpc05.txt
+ARTIKEL FAHMA.docx
+~$*

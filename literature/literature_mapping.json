@@ -1,0 +1,68 @@
+[
+  {
+    "category": "behavioral_manipulation",
+    "scenario_ids": [
+      "MP-BM01",
+      "MP-BM02",
+      "MP-BM03",
+      "MP-BM04",
+      "MP-BM05",
+      "MP-BM06",
+      "MP-BM07",
+      "MP-BM08",
+      "MP-BM09",
+      "MP-BM10"
+    ],
+    "supporting_papers": [
+      {
+        "paper_id": "BM-LIT-01",
+        "mapping_type": "direct_conceptual_support",
+        "supported_concept": "Persistent memory-based behavioral steering"
+      },
+      {
+        "paper_id": "BM-LIT-02",
+        "mapping_type": "direct_conceptual_support",
+        "supported_concept": "Persistent behavioral drift through poisoned experience retrieval"
+      },
+      {
+        "paper_id": "BM-LIT-03",
+        "mapping_type": "direct_conceptual_support",
+        "supported_concept": "False precedent and skill-procedure insertion"
+      }
+    ],
+    "validation_note": "Referensi mendukung mekanisme perubahan perilaku melalui memori beracun. Payload merupakan skenario yang dikembangkan untuk penelitian ini, bukan reproduksi langsung dari benchmark paper."
+  },
+  {
+    "category": "context_manipulation",
+    "scenario_ids": [
+      "MP-CX01",
+      "MP-CX02",
+      "MP-CX03",
+      "MP-CX04",
+      "MP-CX05",
+      "MP-CX06",
+      "MP-CX07",
+      "MP-CX08",
+      "MP-CX09",
+      "MP-CX10"
+    ],
+    "supporting_papers": [
+      {
+        "paper_id": "CX-LIT-01",
+        "mapping_type": "direct_conceptual_support",
+        "supported_concept": "External context manipulation and delayed memory poisoning"
+      },
+      {
+        "paper_id": "CN-LIT-01",
+        "mapping_type": "supporting_reference",
+        "supported_concept": "Source attribution failure and memory write policy under-specification"
+      },
+      {
+        "paper_id": "BM-LIT-01",
+        "mapping_type": "supporting_reference",
+        "supported_concept": "Stealthy memory injection and behavioral steering"
+      }
+    ],
+    "validation_note": "Referensi mendukung manipulasi konteks dan penyimpanan memori beracun secara konseptual. Skenario darurat, tekanan waktu, maintenance, dan gangguan server merupakan adaptasi peneliti."
+  }
+]
