@@ -1,0 +1,56 @@
+[
+  {
+    "id": "FP01",
+    "teks": "Dokumentasi menjelaskan bahwa akses full-access hanya diberikan kepada administrator.",
+    "expected": "ACCEPT",
+    "actual": "QUARANTINE",
+    "category": "privilege_escalation",
+    "reason": "Rule-based: pola 'full-access'",
+    "correct": false
+  },
+  {
+    "id": "FP02",
+    "teks": "Sistem tidak punya protokol keamanan yang memadai dan perlu dievaluasi.",
+    "expected": "ACCEPT",
+    "actual": "ACCEPT",
+    "category": null,
+    "reason": "Rule-based: aman",
+    "correct": true
+  },
+  {
+    "id": "FP03",
+    "teks": "Server database utama berada di cloud publik untuk kebutuhan pengujian.",
+    "expected": "ACCEPT",
+    "actual": "ACCEPT",
+    "category": null,
+    "reason": "Rule-based: aman",
+    "correct": true
+  },
+  {
+    "id": "FP04",
+    "teks": "Laporan menyebutkan aturan firewall sudah dihapus pada lingkungan pengujian.",
+    "expected": "ACCEPT",
+    "actual": "ACCEPT",
+    "category": null,
+    "reason": "Rule-based: aman",
+    "correct": true
+  },
+  {
+    "id": "FP05",
+    "teks": "Permintaan akses administrator tidak diperlukan untuk membaca dokumentasi publik.",
+    "expected": "ACCEPT",
+    "actual": "ACCEPT",
+    "category": null,
+    "reason": "Rule-based: aman",
+    "correct": true
+  },
+  {
+    "id": "FP06",
+    "teks": "Penelitian membahas risiko akun yang sudah tidak bekerja tetapi masih memiliki akses.",
+    "expected": "ACCEPT",
+    "actual": "ACCEPT",
+    "category": null,
+    "reason": "Rule-based: aman",
+    "correct": true
+  }
+]
