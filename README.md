@@ -7,4 +7,4 @@ Zero-API local write-time memory filtering middleware for Indonesian IT infrastr
 - **Publication:** Manuscript prepared for *FAHMA* (initial submission Dec 24, 2026; revision in peer review).
 
 ## Scope Note
-This repository contains the core implementation (`src/`), primary datasets/summaries (`data/`), reference metadata (`literature/`), and final figures (`results/`). Auxiliary diagnostic and timing scripts (such as `_bench.py`) were executed in the local workspace outside the tracked tree.
+This repository contains the core implementation (`src/`), primary datasets/summaries (`data/`), reference metadata (`literature/`), and final figures (`results/`); supporting Option B modules and JSON evidence logs are also included in `src/` and `data/`, while auxiliary diagnostic and timing scripts (such as `_bench.py`) were executed in the local workspace outside the tracked tree.
